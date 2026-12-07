@@ -30,7 +30,7 @@ const teamMembers = [
     role: "Senior Advisor",
     image: "/maayak.png",
     bio: "Senior advisor with experience across industry and government. Previously advised Patanjali at a senior level and served as a Nodal Officer in Gujarat. Brings business and public-sector depth to Instrek's growth and partnerships.",
-    location: "Gujarat, IND",
+    location: "Delhi, IND",
   },
   {
     id: 3,
