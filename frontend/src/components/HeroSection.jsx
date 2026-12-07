@@ -91,7 +91,8 @@ const HeroSection = () => {
         ))}
       </div>
 
-      {/* Gradient Overlay Removed */}
+      {/* Light overlay so the dark text stays readable over the image */}
+      <div className="absolute inset-0 z-10 pointer-events-none bg-white/70 md:bg-transparent md:bg-gradient-to-r md:from-white/90 md:via-white/70 md:to-white/10" />
 
       {/* Text Content */}
       <div className="relative z-20 w-full px-4 sm:px-6 md:px-12 lg:px-16 xl:px-20 flex flex-col items-start max-w-4xl mx-auto sm:mx-0">
